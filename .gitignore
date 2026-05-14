@@ -1,0 +1,2 @@
+# Per-release JAR + checksum staging output. Never commit.
+dist/
